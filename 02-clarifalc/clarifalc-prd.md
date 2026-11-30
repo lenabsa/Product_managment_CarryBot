@@ -12,8 +12,8 @@ Diplômée d'un Master MIASHS – parcours **Technologie et Handicap** et étudi
 * **Contexte :** Projet Master 2 MIASHS (2025–2026) — Formalisation produit
 * **Objectif :** Faciliter le transport d'objets légers en intérieur et renforcer l'autonomie des personnes âgées et en situation de handicap moteur.
 * **Livrables :**
-  * [Présentation, Vision & Arbitrages](./projects/carrybot/README.md)
-  * [Personas, Scénarios & Parcours](./projects/carrybot/personas.md)
+  * [Présentation, Vision & Arbitrages](././projects/carrybot/README.md)
+  * [Personas, Scénarios & Parcours](../projects/carrybot/personas.md)
   * [User Stories, Backlog & KPI](./projects/carrybot/user-stories.md)
 
 ### 02 — ClariFALC | Assistant SaaS & IA de simplification cognitive (Software / AI PM)
