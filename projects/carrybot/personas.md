@@ -1,64 +1,64 @@
-# CarryBot — Personas
+# CarryBot — Personas & Parcours Utilisateurs
 
 ## Objectif
+Les personas permettent d'ancrer les décisions produit dans les réalités physiques, cognitives et environnementales des utilisateurs cibles de CarryBot. Ils guident la priorisation des fonctionnalités et les choix d'accessibilité.
 
-Les personas permettent de représenter les principaux profils d'utilisateurs ciblés par CarryBot. Ils servent de référence pour identifier les besoins, les contraintes et les attentes à prendre en compte dans la conception du produit.
+*Note : Les profils de Marie et Lucas sont issus du rapport de projet Master 2 MIASHS. Les scénarios d'usage, hypothèses produit et parcours ci-dessous constituent une formalisation complémentaire orientée Product Management.*
 
-Les deux personas ci-dessous sont issus du rapport de projet réalisé dans le cadre du Master 2 MIASHS – Technologie et Handicap.
+---
 
-## Persona 1 — Marie, 75 ans, retraitée
+## Persona 1 — Marie, 75 ans, retraitée vivant seule en appartement
+* **Contexte de vie :** Vit dans un appartement de plain-pied. Se déplace lentement et fatigue vite lorsqu'elle doit porter des objets entre la cuisine et le salon.
+* **Objectif principal :** Conserver son autonomie au quotidien tout en évitant les pertes d'équilibre liées au port d'objets.
+* **Scénario d'usage type :** À l'heure du déjeuner, Marie prépare un plateau léger (assiette, verre d'eau, médicaments) dans sa cuisine et souhaite l'acheminer jusqu'à son fauteuil au salon sans faire plusieurs allers-retours.
+* **Frictions actuelles :**
+  * Difficulté à marcher tout en tenant un objet à deux mains.
+  * Appréhension face aux applications numériques complexes ou aux petits textes.
+  * Crainte que le robot ne renverse son verre ou ne percute un meuble.
+* **Besoins clés :**
+  * Commandes visuelles très simples et lisibles.
+  * Déplacement fluide avec maintien stable de la charge.
+  * Possibilité d'arrêter le robot instantanément en cas d'hésitation.
 
-**Profil :** Personne âgée.
+---
 
-**Objectif principal :** Conserver son autonomie dans les activités quotidiennes et faciliter le transport de petits objets.
+## Persona 2 — Lucas, 30 ans, actif en fauteuil roulant manuel
+* **Contexte de vie :** Travaille à domicile et utilise un fauteuil roulant manuel. Ses deux mains sont mobilisées lorsqu'il propulse son fauteuil.
+* **Objectif principal :** Déplacer des objets du quotidien d'une pièce à l'autre sans dépendre d'un tiers ni poser les objets sur ses genoux.
+* **Scénario d'usage type :** Lucas souhaite transporter son ordinateur portable, une bouteille d'eau ou des dossiers de son bureau vers son salon tout en gardant les mains libres pour manœuvrer son fauteuil.
+* **Frictions actuelles :**
+  * Impossibilité de transporter des objets fragiles ou encombrants tout en se déplaçant.
+  * Besoin d'une interface utilisable d'une seule main ou avec des zones tactiles larges.
+  * Exigence d'un contrôle réactif et d'un bouton d'arrêt physique accessible à hauteur de fauteuil.
+* **Besoins clés :**
+  * Pilotage précis et réactif depuis son smartphone.
+  * Plateforme stable capable de supporter jusqu'à 2 kg sans glissement.
+  * Double sécurité d'arrêt (application + bouton physique accessible).
 
-**Besoins identifiés :**
-- Transporter des objets du quotidien sans effort physique important.
-- Utiliser un dispositif simple à comprendre et à manipuler.
-- Disposer d'un robot stable et sécurisant.
-- Éviter les déplacements répétitifs et contraignants.
+---
 
-**Contraintes à prendre en compte :**
-- Difficultés potentielles liées aux déplacements.
-- Prise en main intuitive.
-- Réduction de la complexité des commandes.
+## Hypothèses produit à valider
+1. **Hypothèse d'adoption :** Une interface limitée aux commandes directionnelles essentielles représentées par des pictogrammes permet une prise en main autonome en moins de 5 minutes, même pour un utilisateur peu familier du numérique.
+2. **Hypothèse de sécurité :** L'association d'un arrêt d'urgence logiciel et d'un bouton physique réduit l'anxiété d'utilisation et prévient les incidents domestiques.
+3. **Hypothèse de valeur :** La stabilisation active de la plateforme permet de transporter des objets courants (jusqu'à 2 kg) sans chute ni renversement lors des phases d'accélération ou de freinage.
 
-## Persona 2 — Lucas, 30 ans, à mobilité réduite
+---
 
-**Profil :** Adulte en situation de mobilité réduite.
+## Parcours utilisateur cible (Flux nominal)
+1. **Préparation :** L'utilisateur place l'objet léger (≤ 2 kg) sur la plateforme stabilisée de CarryBot.
+2. **Connexion & Lancement :** L'utilisateur ouvre l'application mobile (interface simplifiée à pictogrammes).
+3. **Pilotage :** L'utilisateur actionne les commandes directionnelles pour guider CarryBot jusqu'à la pièce souhaitée.
+4. **Sécurisation (si besoin) :** En cas d'obstacle ou d'imprévu, l'utilisateur déclenche l'arrêt via l'application ou le bouton physique.
+5. **Récupération :** Une fois le robot à l'arrêt complet, l'utilisateur récupère son objet en toute sécurité.
 
-**Objectif principal :** Renforcer son autonomie en facilitant le transport d'objets dans son environnement intérieur.
+---
 
-**Besoins identifiés :**
-- Déplacer des objets du quotidien sans dépendre systématiquement d'une autre personne.
-- Contrôler facilement les déplacements du robot.
-- Disposer d'une interface accessible et intuitive.
-- Pouvoir arrêter le robot rapidement en cas de besoin.
+## Synthèse des besoins & Implications produit
 
-**Contraintes à prendre en compte :**
-- Accessibilité des modalités de commande.
-- Simplicité des interactions.
-- Sécurité et stabilité du robot.
-
-## Synthèse des besoins communs
-
-| Besoin | Importance produit |
-|---|---|
-| Transport d'objets légers | Essentiel |
-| Commandes simples | Élevée |
-| Déplacement stable | Élevée |
-| Arrêt d'urgence | Élevée |
-| Interface accessible | Élevée |
-| Contrôle manuel | Élevée |
-
-## Implications pour le Product Management
-
-L'analyse des personas fait ressortir plusieurs orientations produit :
-
-1. Prioriser le transport d'objets légers en intérieur.
-2. Concevoir une interface de commande accessible.
-3. Garantir un contrôle manuel compréhensible.
-4. Intégrer la sécurité dès la conception.
-5. Limiter la charge cognitive liée à l'utilisation du robot.
-
-*Note : ces personas reprennent les profils-types présentés dans le rapport. Les éléments complémentaires de cette page constituent une formalisation produit des besoins identifiés.*
+| Besoin utilisateur | Niveau de priorité | Implication directe sur le produit |
+|---|---|---|
+| Transport d'objets légers (≤ 2 kg) | Critique (P0) | Dimensionnement mécanique et essais de charge dédiés. |
+| Commandes simples et visuelles | Critique (P0) | Interface mobile épurée basée sur des pictogrammes explicites. |
+| Arrêt d'urgence immédiat (logiciel + physique) | Critique (P0) | Priorisation de la sécurité active avant les fonctionnalités secondaires. |
+| Stabilisation de la plateforme | Élevé (P1) | Intégration d'un capteur d'inclinaison et d'un vérin correcteur. |
+| Personnalisation de l'accessibilité (contraste, voix, langue) | Élevé (P1) | Déploiement en seconde vague pour élargir l'inclusion sensorielle. |
