@@ -1,47 +1,48 @@
 # CarryBot — Robot compagnon d'assistance
 
 ## 1. Présentation du projet
+**CarryBot** est un projet de conception d'un robot mobile d'assistance destiné à faciliter le transport d'objets légers en intérieur pour les personnes âgées et les personnes en situation de handicap moteur.
 
-**CarryBot** est un projet de conception d'un robot d'assistance destiné à faciliter le transport d'objets légers en intérieur pour les personnes âgées et les personnes en situation de handicap moteur.
+* **Contexte :** Master 2 MIASHS – parcours Technologie et Handicap
+* **Période :** 2025–2026
+* **Rôle :** Cheffe de projet (pilotage, cadrage fonctionnel et tests)
+* **Statut du document :** Formalisation produit rétrospective à partir des travaux et du rapport de projet
 
-**Contexte :** Master 2 MIASHS – parcours Technologie et Handicap  
-**Période :** 2025–2026  
-**Rôle :** Cheffe de projet
+---
 
 ## 2. Problématique utilisateur
+Pour les personnes présentant une perte d'autonomie ou des limitations motrices, le transport d'objets du quotidien (tasse, repas, médicaments, livres) d'une pièce à l'autre génère une fatigue physique importante, un risque de chute et une dépendance fréquente à un aidant.
 
-Le transport d'objets du quotidien peut représenter une difficulté pour certaines personnes ayant des limitations motrices.
+**L'enjeu produit :** Concevoir une solution d'assistance capable de réduire cet effort physique tout en garantissant une prise en main immédiate, une interaction accessible et un niveau de sécurité élevé en environnement domestique.
 
-L'enjeu du projet est de concevoir une solution permettant de réduire l'effort physique nécessaire au déplacement de petits objets, tout en proposant une interaction accessible et sécurisée.
+---
 
-## 3. Vision produit
+## 3. Vision produit & Proposition de valeur
+* **Vision produit :** Offrir aux personnes en perte d'autonomie un compagnon d'assistance simple, sûr et accessible pour transporter leurs objets du quotidien en intérieur sans effort.
+* **Proposition de valeur :** Contrairement aux solutions robotiques complexes ou coûteuses, CarryBot privilégie une interface épurée à base de pictogrammes, une plateforme stabilisée et des dispositifs d'arrêt d'urgence doubles (logiciel et physique) adaptés aux contraintes motrices et cognitives.
 
-Concevoir un robot d'assistance simple à utiliser, capable de transporter des objets légers en intérieur et de contribuer à l'autonomie de ses utilisateurs.
+---
 
 ## 4. Public cible
+* **Personnes âgées** rencontrant une fatigabilité ou des difficultés d'équilibre lors des déplacements avec les mains encombrées.
+* **Personnes en situation de handicap moteur** (ex. usage d'un fauteuil roulant ou mobilité réduite d'un membre supérieur) souhaitant gagner en autonomie à domicile.
+* **Aidants familiaux ou professionnels** (utilisateurs secondaires) intervenant ponctuellement pour la mise en service ou l'arrêt d'urgence.
 
-- Personnes âgées rencontrant des difficultés de déplacement ou de transport d'objets.
-- Personnes en situation de handicap moteur.
-- Utilisateurs ayant besoin d'une assistance ponctuelle dans leurs activités quotidiennes.
+---
 
-## 5. Mon rôle dans le projet
+## 5. Périmètre V1 & Arbitrages produit (Trade-offs)
+Afin de garantir la faisabilité technique et la sécurité des utilisateurs sur un premier prototype, plusieurs choix d'arbitrage ont été assumés :
 
-- Analyse des besoins et des usages.
-- Définition des fonctionnalités attendues.
-- Formalisation des exigences fonctionnelles.
-- Réflexion sur l'ergonomie et l'accessibilité de l'interface.
-- Coordination des activités et suivi de l'avancement du projet.
+| Décision produit | Choix retenu (V1) | Option écartée (Hors périmètre V1) | Justification |
+|---|---|---|---|
+| **Environnement d'usage** | Intérieur uniquement (sols plats ou légères irrégularités) | Usage extérieur | Maîtrise des risques de basculement et simplicité de navigation. |
+| **Capacité de charge** | Objets légers (jusqu'à ~2 kg) | Charges lourdes | Réduction de l'inertie, meilleure stabilité et sécurité accrue. |
+| **Mode de pilotage** | Commande manuelle directe via application mobile simplifiée | Navigation 100 % autonome (cartographie SLAM) | L'utilisateur garde le contrôle permanent, ce qui renforce la confiance et réduit la complexité technique. |
+| **Interface prioritaire** | Pictogrammes universels en P0, options avancées (voix, contraste) en P1 | Interface vocale unique dès le lancement | Garantir un socle visuel fiable même en environnement bruyant avant d'enrichir les modalités d'accessibilité. |
 
-## 6. Approche produit
+---
 
-Cette étude de cas sera structurée autour de plusieurs dimensions du Product Management :
-
-- Product Vision et proposition de valeur.
-- User Research et personas.
-- Parcours utilisateur et scénarios d'usage.
-- Spécifications fonctionnelles.
-- User Stories et Product Backlog.
-- Priorisation des fonctionnalités.
-- Indicateurs de performance (KPI).
-
-*Les livrables complémentaires présentés dans cette étude de cas permettront de formaliser rétrospectivement la démarche produit à partir du projet réalisé.*
+## 6. Mon rôle et démarche produit
+* **Discovery & Cadrage :** Identification des cas d'usage critiques, définition des personas et rédaction des exigences fonctionnelles.
+* **Conception & Accessibilité :** Définition des principes ergonomiques de l'application mobile (lisibilité, simplicité des commandes, sécurité).
+* **Pilotage & Qualité :** Coordination de l'équipe projet, structuration du backlog en User Stories, suivi de l'avancement et pilotage des campagnes d'essais et de correction des anomalies.
