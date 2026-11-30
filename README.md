@@ -3,9 +3,9 @@
 
 Bienvenue sur mon portfolio dédié au Product Management.
 
-Je suis diplômée d'un Master MIASHS – Technologie et Handicap et actuellement en poursuite de spécialisation en Product Management à HETIC.
+Je suis étudiante en Master 2 MIASHS – parcours Technologie et Handicap. À travers mes projets universitaires et technologiques, je développe une approche centrée sur les utilisateurs, l'accessibilité et la conception de solutions innovantes.
 
-Ce portfolio présente mes projets, mes compétences et ma démarche autour de la conception et du pilotage de produits numériques et technologiques.
+Ce portfolio présente des projets concrets dans lesquels je mets en pratique des compétences de Product Management : définition de la vision produit, analyse des besoins utilisateurs, conception fonctionnelle, gestion de projet et suivi des livrables.
 
 ## Projets
 
