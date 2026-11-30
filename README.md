@@ -16,9 +16,10 @@ Ce portfolio présente des projets concrets dans lesquels je mets en pratique de
 Projet de conception d'un robot d'assistance destiné à faciliter le transport d'objets légers en intérieur et à favoriser l'autonomie des personnes âgées et des personnes en situation de handicap moteur.
 
 **Axes de travail :**
-- Analyse des besoins utilisateurs
-- Définition des personas et scénarios d'usage
-- Rédaction du cahier des charges
+- Identification des besoins et problématiques utilisateurs
+- Définition de la vision et de la proposition de valeur
+- Élaboration des personas et scénarios d'usage
+- Formalisation des besoins et des exigences fonctionnelles
 - Conception fonctionnelle et ergonomique
 - Coordination et suivi de projet
 
