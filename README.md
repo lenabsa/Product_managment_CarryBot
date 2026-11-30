@@ -12,7 +12,7 @@ Diplômée d'un Master MIASHS – parcours **Technologie et Handicap** et étudi
 * **Contexte :** Projet Master 2 MIASHS (2025–2026) — Formalisation produit
 * **Objectif :** Faciliter le transport d'objets légers en intérieur et renforcer l'autonomie des personnes âgées et en situation de handicap moteur.
 * **Livrables :**
-  * [Présentation, Vision & Arbitrages](./01-carrybot/carrybot-presentation.md)
+  * [Présentation, Vision & Arbitrages](../01-carrybot/carrybot-presentation.md)
   * [Personas, Scénarios & Parcours](./01-carrybot/carrybot-personas.md)
   * [User Stories, Backlog & KPI](./01-carrybot/carrybot-user-stories.md)
 
